@@ -1,0 +1,9 @@
+outputs/
+envs/
+__pycache__/
+*.pkl
+*.pt
+*.pth
+*.ckpt
+.ipynb_checkpoints/
+slurm-runs/
